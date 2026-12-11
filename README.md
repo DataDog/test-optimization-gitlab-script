@@ -18,8 +18,8 @@ test_node:
   script:
     - |
       LANGUAGES="js" SITE="datadoghq.com" API_KEY="YOUR_API_KEY_SECRET" \
-      SRC=$(curl -fsSL https://github.com/DataDog/test-optimization-gitlab-script/releases/download/v1.4.0/script.sh); \
-      echo "$SRC" | sha256sum | grep -q '^96e09d6b59a62a0eb861d32f4f2f81c7be7b2222b1b5ca546ba18862227d85cc' && \
+      SRC=$(curl -fsSL https://github.com/DataDog/test-optimization-gitlab-script/releases/download/v1.4.1/script.sh); \
+      echo "$SRC" | sha256sum | grep -q '^236efc029e055194dd05d416cae10de7a5c48f470c171548c73813fe8e8d279d' && \
         source <(echo "$SRC") || \
         echo "ERROR: SHA256 mismatch. Datadog Test Optimization autoinstrumentation not enabled." >&2
     - npm run test
@@ -62,8 +62,8 @@ test_node:
     - export DD_TAGS="layer:api,team:intake,key:value"
     - |
       LANGUAGES="js" SITE="datadoghq.com" \
-      SRC=$(curl -fsSL https://github.com/DataDog/test-optimization-gitlab-script/releases/download/v1.4.0/script.sh); \
-      echo "$SRC" | sha256sum | grep -q '^96e09d6b59a62a0eb861d32f4f2f81c7be7b2222b1b5ca546ba18862227d85cc' && \
+      SRC=$(curl -fsSL https://github.com/DataDog/test-optimization-gitlab-script/releases/download/v1.4.1/script.sh); \
+      echo "$SRC" | sha256sum | grep -q '^236efc029e055194dd05d416cae10de7a5c48f470c171548c73813fe8e8d279d' && \
         source <(echo "$SRC") || \
         echo "ERROR: SHA256 mismatch. Datadog Test Optimization autoinstrumentation not enabled." >&2
     - npm run test
@@ -83,8 +83,8 @@ test_node_vitest:
   script:
     - |
       LANGUAGES="js" SITE="datadoghq.com" API_KEY="YOUR_API_KEY_SECRET" \
-      SRC=$(curl -fsSL https://github.com/DataDog/test-optimization-gitlab-script/releases/download/v1.4.0/script.sh); \
-      echo "$SRC" | sha256sum | grep -q '^96e09d6b59a62a0eb861d32f4f2f81c7be7b2222b1b5ca546ba18862227d85cc' && \
+      SRC=$(curl -fsSL https://github.com/DataDog/test-optimization-gitlab-script/releases/download/v1.4.1/script.sh); \
+      echo "$SRC" | sha256sum | grep -q '^236efc029e055194dd05d416cae10de7a5c48f470c171548c73813fe8e8d279d' && \
         source <(echo "$SRC") || \
         echo "ERROR: SHA256 mismatch. Datadog Test Optimization autoinstrumentation not enabled." >&2
     - export NODE_OPTIONS="$NODE_OPTIONS --import $DD_TRACE_ESM_IMPORT"
@@ -103,8 +103,8 @@ test_go:
   script:
     - |
       LANGUAGES="go" SITE="datadoghq.com" API_KEY="YOUR_API_KEY_SECRET" \
-      SRC=$(curl -fsSL https://github.com/DataDog/test-optimization-gitlab-script/releases/download/v1.4.0/script.sh); \
-      echo "$SRC" | sha256sum | grep -q '^96e09d6b59a62a0eb861d32f4f2f81c7be7b2222b1b5ca546ba18862227d85cc' && \
+      SRC=$(curl -fsSL https://github.com/DataDog/test-optimization-gitlab-script/releases/download/v1.4.1/script.sh); \
+      echo "$SRC" | sha256sum | grep -q '^236efc029e055194dd05d416cae10de7a5c48f470c171548c73813fe8e8d279d' && \
         source <(echo "$SRC") || \
         echo "ERROR: SHA256 mismatch. Datadog Test Optimization autoinstrumentation not enabled." >&2
     - go test ./...
@@ -126,8 +126,8 @@ test_rust:
   script:
     - |
       LANGUAGES="rust" SITE="datadoghq.com" API_KEY="YOUR_API_KEY_SECRET" \
-      SRC=$(curl -fsSL https://github.com/DataDog/test-optimization-gitlab-script/releases/download/v1.4.0/script.sh); \
-      echo "$SRC" | sha256sum | grep -q '^96e09d6b59a62a0eb861d32f4f2f81c7be7b2222b1b5ca546ba18862227d85cc' && \
+      SRC=$(curl -fsSL https://github.com/DataDog/test-optimization-gitlab-script/releases/download/v1.4.1/script.sh); \
+      echo "$SRC" | sha256sum | grep -q '^236efc029e055194dd05d416cae10de7a5c48f470c171548c73813fe8e8d279d' && \
         source <(echo "$SRC") || \
         echo "ERROR: SHA256 mismatch. Datadog Test Optimization autoinstrumentation not enabled." >&2
     - cargo test
