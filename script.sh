@@ -102,8 +102,8 @@ export DD_CIVISIBILITY_AUTO_INSTRUMENTATION_PROVIDER="gitlab"
 
 # Keep the installer URL and checksum pinned together so the wrapper executes a
 # deterministic upstream payload.
-installation_script_url="https://install.datadoghq.com/scripts/install_test_visibility_v17.sh"
-installation_script_checksum="669f7969cd53bea87a49c611455272fcd809fc9a08d053a1b76e9c5958c1b3e5"
+installation_script_url="https://install.datadoghq.com/scripts/install_test_visibility_v18.sh"
+installation_script_checksum="02f2ca552176a99d5d6dc4b7fd7a18bd66ffd98d67b3de2be7c705ff62a057eb"
 script_filepath="install_test_visibility.sh"
 
 if command -v curl >/dev/null 2>&1; then
